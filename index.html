@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#0b1220"><title>Dünya Haritası</title>
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png">
+<style>
+html,body{margin:0;height:100%;background:#0b1220;overflow:hidden;font-family:system-ui,sans-serif;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent}
+canvas{position:fixed;inset:0;touch-action:none;display:block}
+#names{position:fixed;top:calc(env(safe-area-inset-top,0px) + 12px);right:12px;padding:10px 14px;border:0;border-radius:20px;background:rgba(255,255,255,.14);color:#fff;font-size:14px;backdrop-filter:blur(8px)}
+#names.on{background:#2f7df6}
+#card{position:fixed;left:12px;bottom:calc(env(safe-area-inset-bottom,0px) + 12px);max-width:78vw;padding:12px 40px 12px 14px;border-radius:16px;background:rgba(20,28,46,.92);color:#fff;display:none;gap:12px;align-items:center;box-shadow:0 4px 20px #0008}
+#card.show{display:flex}
+#flag{font-size:46px;line-height:1}
+#tr{font-size:18px;font-weight:600}#cap{font-size:14px;opacity:.8;margin-top:3px}#sub{font-size:12px;opacity:.55;margin-top:3px}
+#x{position:absolute;top:4px;right:8px;background:none;border:0;color:#fff;font-size:22px;opacity:.6}
+#load{position:fixed;inset:0;display:grid;place-items:center;color:#9fb3d9}
+</style></head><body>
+<canvas id="c"></canvas><div id="load">Yükleniyor…</div>
+<button id="names">İsimleri göster</button>
+<div id="card"><div id="flag"></div><div><div id="tr"></div><div id="cap"></div><div id="sub"></div></div><button id="x">×</button></div>
+<script src="d3.min.js"></script><script src="topojson-client.min.js"></script><script src="app.js"></script>
+</body></html>
